@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TextTrigger AI</title>
+    <style>
+        :root {
+            --bg-color: #0A0E1A;
+            --surface-color: #151D33;
+            --primary-color: #00FFCC;
+            --text-color: #FFFFFF;
+            --text-secondary: rgba(255, 255, 255, 0.7);
+            --border-color: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--surface-color);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(0, 255, 204, 0.1);
+            padding-bottom: 8px;
+        }
+
+        p, li {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .highlight-box {
+            background-color: var(--bg-color);
+            border-left: 4px solid var(--primary-color);
+            padding: 15px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: var(--text-color);
+            font-weight: 500;
+        }
+
+        .contact-info {
+            background-color: var(--bg-color);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin-top: 20px;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 10px;
+            }
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Privacy Policy</h1>
+    <div class="subtitle">Last Updated: June 06, 2026</div>
+
+    <p>Misvan Softwares ("we," "our," or "us") operates the <strong>TextTrigger AI</strong> mobile application (the "App"). We are committed to protecting your privacy and ensuring transparency regarding how your data is handled.</p>
+    
+    <p>By installing and using TextTrigger AI, you agree to the collection and use of information in accordance with this Privacy Policy.</p>
+
+    <h2>1. Data Collection and Processing Philosophy</h2>
+    <p>TextTrigger AI is designed with a <strong>privacy-first, local-processing architecture</strong>.</p>
+    
+    <div class="highlight-box">
+        <p>Your data stays on your device. We do not use remote servers to extract or analyze your scanned items.</p>
+    </div>
+
+    <ul>
+        <li><strong>On-Device OCR Processing:</strong> The primary feature of the app is extracting text (such as phone numbers, emails, location strings, and utility tokens) from images. All Optical Character Recognition (OCR) analysis is performed entirely <strong>on your device</strong> using Google ML Kit.</li>
+        <li><strong>No Server Uploads:</strong> Images captured via your live camera or imported from your gallery are never uploaded, transmitted, or stored on external servers or databases. The data is processed in temporary memory and discarded as soon as the session is closed or cleared.</li>
+    </ul>
+
+    <h2>2. Permissions We Request</h2>
+    <p>To provide its core utility, the App requires explicit access to specific system features. You can grant or revoke these permissions at any time via your device settings:</p>
+    <ul>
+        <li><strong>Camera Permission (<code>android.permission.CAMERA</code>):</strong> Required to allow you to snap pictures of physical bills, business cards, or text notes for live text extraction.</li>
+        <li><strong>Storage / Media Access:</strong> Required to allow you to select existing images from your local gallery for text scanning.</li>
+    </ul>
+
+    <h2>3. Third-Party Services and Analytics</h2>
+    <p>While the core functional processing happens locally, the App integrates trusted third-party SDKs to support monetization and functionality:</p>
+    
+    <h3>Google AdMob</h3>
+    <p>We use Google AdMob to serve adaptive banner and interstitial advertisements within the app. AdMob may collect and use certain device identifiers to serve tailored ads. You can review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy & Terms</a> to learn more about how they handle data. You can manage personalized advertising preferences via your Android device’s Google Ads Settings.</p>
+
+    <h3>Google ML Kit</h3>
+    <p>The App utilizes Google ML Kit for on-device text recognition. Google ML Kit may use configuration data and performance metrics to improve the quality of its local models, but it does not send the actual content of your images or extracted text to Google servers.</p>
+
+    <h2>4. Data Retention and Deletion</h2>
+    <ul>
+        <li><strong>No Permanent Storage:</strong> TextTrigger AI does not maintain a remote database or cloud backup of your scanned text logs or documents.</li>
+        <li><strong>User Control:</strong> Any historical action chips displayed on your dashboard interface are stored locally in active UI state memory. You can permanently clear this local layout at any moment by clicking the <strong>Delete/Clear</strong> icon inside the app top bar.</li>
+    </ul>
+
+    <h2>5. Children’s Privacy</h2>
+    <p>Our services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we can take necessary actions.</p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top. You are advised to review this Privacy Policy periodically for any changes.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions or suggestions regarding this Privacy Policy or the security of TextTrigger AI, please feel free to reach out to us:</p>
+    
+    <div class="contact-info">
+        <p><strong>Developer:</strong> Misvan Softwares</p>
+        <p><strong>Email:</strong> <a href="mailto:support@misvansoftwares.com">misvan24@gmail.com</a></p>
+    </div>
+</div>
+
+</body>
+</html>
